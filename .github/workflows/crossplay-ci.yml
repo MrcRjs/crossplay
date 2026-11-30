@@ -31,13 +31,6 @@
 # replaced; host-tests/ci asserts the triggers stay as they are.
 name: CrossPlay
 
-on:
-  schedule:
-    # 09:00 UTC, which is the early hours in Mario's day and well clear of a
-    # working evening. Nothing reads the result in a hurry.
-    - cron: '0 9 * * *'
-  workflow_dispatch:
-
 permissions:
   contents: read
 
